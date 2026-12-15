@@ -3,44 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jurgensen · Bid Intelligence</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<title>ODOT Bid Intelligence</title>
 <style>
   :root{
-    /* Jurgensen brand: green #149947, charcoal #1f1f1f, gray #58585a */
-    --navy:#1f1f1f; --navy2:#149947; --slate:#58585a; --ink:#1f1f1f;
-    --amber:#149947; --green:#149947; --red:#d4453a; --yellow:#e0a008;
-    --line:#e3e8ee; --bg:#f5f6f5; --card:#fff;
+    --navy:#0f2740; --navy2:#16395c; --slate:#5b6b7d; --ink:#13202e;
+    --amber:#f0a000; --green:#1f9d57; --red:#d4453a; --yellow:#e0a008;
+    --line:#e3e8ee; --bg:#f4f6f9; --card:#fff;
   }
   *{box-sizing:border-box}
-  body{margin:0;font-family:"Open Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
        background:var(--bg);color:var(--ink);}
-  header{background:var(--navy);color:#fff;padding:14px 28px;display:flex;align-items:center;gap:13px;
-         border-bottom:3px solid var(--green);box-shadow:0 2px 12px rgba(0,0,0,.18);cursor:pointer}
-  header .logo{width:42px;height:42px;border-radius:7px;background:var(--green);color:#fff;
-       font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:27px;
-       display:flex;align-items:center;justify-content:center;line-height:1;flex:none}
-  header .co{font-family:"Rubik",sans-serif;font-weight:700;font-size:18px;letter-spacing:1.6px;line-height:1.05}
-  header .prod{font-size:11.5px;color:#9bd3ad;letter-spacing:.6px;margin-top:3px;text-transform:uppercase}
-  header .tag{font-size:12.5px;color:#b9bdb9;align-self:center;margin-left:8px}
-  header .badge{margin-left:auto;font-size:11px;color:#bfe3c8;border:1px solid #2f7d46;padding:3px 10px;border-radius:20px;letter-spacing:.3px}
-  .hero{background:linear-gradient(180deg,#ffffff 0%,#eef4ef 100%);border-bottom:1px solid var(--line);padding:48px 20px 44px}
+  header{background:linear-gradient(100deg,var(--navy),var(--navy2));color:#fff;padding:18px 28px;
+         display:flex;align-items:baseline;gap:14px;box-shadow:0 2px 10px rgba(0,0,0,.12);cursor:pointer}
+  header h1{font-size:19px;margin:0;font-weight:650;letter-spacing:.2px}
+  header .tag{font-size:12.5px;color:#aebfd1;font-weight:500}
+  header .badge{margin-left:auto;font-size:11px;color:#cfe0f0;border:1px solid #34597f;padding:3px 9px;border-radius:20px}
+  .hero{background:linear-gradient(180deg,#ffffff 0%,#eef3f8 100%);border-bottom:1px solid var(--line);padding:48px 20px 44px}
   .hero-inner{max-width:880px;margin:0 auto;text-align:center}
-  .hero-h1{font-family:"Rubik",sans-serif;font-weight:700;font-size:34px;margin:0 0 12px;letter-spacing:-.4px;color:var(--ink)}
+  .hero-h1{font-weight:700;font-size:34px;margin:0 0 12px;letter-spacing:-.4px;color:var(--ink)}
   .hero-sub{font-size:16px;color:var(--slate);max-width:640px;margin:0 auto 26px;line-height:1.55}
   .hero .search{max-width:660px;margin:0 auto}
   .statrow{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin:32px auto 0}
   .stile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 22px;min-width:148px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
-  .stile .big{font-family:"Rubik",sans-serif;font-weight:700;font-size:25px;color:var(--green);line-height:1}
+  .stile .big{font-weight:700;font-size:25px;color:var(--navy2);line-height:1}
   .stile .cap{font-size:12px;color:var(--slate);margin-top:6px;letter-spacing:.2px}
   .featured{max-width:760px;margin:34px auto 0}
   .feat-label{font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--slate);margin-bottom:11px}
   .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
   @media(max-width:640px){.feat-grid{grid-template-columns:1fr 1fr}}
   .fcard{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;text-align:left;transition:.15s}
-  .fcard:hover{border-color:var(--green);box-shadow:0 4px 12px rgba(20,153,71,.13);transform:translateY(-1px)}
+  .fcard:hover{border-color:var(--navy2);box-shadow:0 4px 12px rgba(22,57,92,.13);transform:translateY(-1px)}
   .fcard .ft{font-weight:600;font-size:13.5px;line-height:1.25}
   .fcard .fn{font-size:11.5px;color:var(--slate);margin-top:5px;font-variant-numeric:tabular-nums}
   .wrap{max-width:980px;margin:26px auto;padding:0 20px}
@@ -58,21 +50,21 @@
   .chips{margin:12px 2px 0;display:flex;gap:8px;flex-wrap:wrap}
   .chips span{font-size:12px;color:var(--slate);margin-right:2px}
   .chip{font-size:12.5px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:5px 12px;cursor:pointer}
-  .chip:hover{border-color:var(--green);color:var(--green)}
+  .chip:hover{border-color:var(--navy2);color:var(--navy2)}
   .panel{display:none;margin-top:24px}
   .head{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:8px}
   .head .code{font-size:13px;color:var(--slate);font-weight:600;letter-spacing:.5px}
-  .head h2{margin:2px 0 0;font-size:22px;font-weight:700;font-family:"Rubik",sans-serif}
+  .head h2{margin:2px 0 0;font-size:22px;font-weight:700}
   .head .meta{color:var(--slate);font-size:13px;margin-left:auto;text-align:right;line-height:1.5}
   .bandbar{display:none;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 0;font-size:13px;color:var(--slate)}
   .bandbar select{padding:8px 11px;font-size:13.5px;border:1px solid var(--line);border-radius:8px;background:#fff;font-family:inherit;cursor:pointer}
-  .bandbar select:focus{outline:none;border-color:var(--green)}
-  .bandnote{color:var(--green);font-weight:600}
-  .winbox{display:none;align-items:center;gap:18px;flex-wrap:wrap;background:#f1f8f3;border:1px solid #cfe7d6;
-          border-left:4px solid var(--green);border-radius:10px;padding:14px 18px;margin-top:14px}
+  .bandbar select:focus{outline:none;border-color:var(--navy2)}
+  .bandnote{color:var(--navy2);font-weight:600}
+  .winbox{display:none;align-items:center;gap:18px;flex-wrap:wrap;background:#f4f7fb;border:1px solid #d5e0ea;
+          border-left:4px solid var(--navy2);border-radius:10px;padding:14px 18px;margin-top:14px}
   .winbox-mid{flex:1;min-width:170px}
-  .winbox-label{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--green);font-weight:700}
-  .winbox-val{font-family:"Rubik",sans-serif;font-weight:700;font-size:28px;color:var(--ink);line-height:1.1;margin-top:3px}
+  .winbox-label{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--navy2);font-weight:700}
+  .winbox-val{font-weight:700;font-size:28px;color:var(--ink);line-height:1.1;margin-top:3px}
   .winbox-range{font-size:12.5px;color:var(--slate);margin-top:3px}
   .winbox-you{font-size:12.5px;margin-top:6px}
   .conf{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:700}
@@ -80,7 +72,7 @@
   .conf.high .conf-dot{background:var(--green)} .conf.med .conf-dot{background:var(--yellow)}
   .conf.low .conf-dot{background:#e8833a} .conf.none .conf-dot{background:#b0b6bc}
   .conf-basis{font-size:11.5px;color:var(--slate);margin-top:4px;max-width:200px}
-  .winbox-note{flex-basis:100%;font-size:11.5px;color:var(--slate);border-top:1px dashed #cfe7d6;padding-top:9px;margin-top:2px}
+  .winbox-note{flex-basis:100%;font-size:11.5px;color:var(--slate);border-top:1px dashed #d5e0ea;padding-top:9px;margin-top:2px}
   .grid{display:grid;grid-template-columns:340px 1fr;gap:18px;margin-top:18px}
   @media(max-width:760px){.grid{grid-template-columns:1fr}}
   .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;
@@ -99,10 +91,10 @@
   .stat{background:#f7f9fb;border:1px solid var(--line);border-radius:9px;padding:11px 12px}
   .stat .k{font-size:11px;color:var(--slate);text-transform:uppercase;letter-spacing:.4px}
   .stat .v{font-size:18px;font-weight:650;font-variant-numeric:tabular-nums;margin-top:3px}
-  .stat.hl{background:#ecf7ef;border-color:#bfe3c8}
+  .stat.hl{background:#fff6e6;border-color:#f3d79a}
   .outhead{font-size:13.5px;line-height:1.55;color:var(--ink);margin-bottom:4px}
   .outrow{display:flex;gap:13px;padding:11px 2px;border-top:1px solid #f0f3f6;align-items:flex-start}
-  .outrow .cnt{flex:none;min-width:46px;text-align:center;font-family:"Rubik",sans-serif;font-weight:700;
+  .outrow .cnt{flex:none;min-width:46px;text-align:center;font-weight:700;
                font-size:17px;color:var(--ink);background:#f7f9fb;border:1px solid var(--line);border-radius:8px;padding:6px 8px}
   .outrow .t{font-weight:600;font-size:13.5px}
   .outrow .x{font-size:12.5px;color:var(--slate);margin-top:3px;line-height:1.5}
@@ -114,7 +106,7 @@
   .outtable .rtag{font-size:11px;font-weight:600;border-radius:10px;padding:2px 8px;background:#eef2f6;color:var(--slate)}
   .chartwrap{margin-top:6px}
   svg{width:100%;display:block}
-  .axis{fill:var(--slate);font-size:10px} .bar{fill:#b6d8bf} .bar:hover{fill:var(--green)}
+  .axis{fill:var(--slate);font-size:10px} .bar{fill:#9db6cf} .bar:hover{fill:var(--navy2)}
   .yourline{stroke:var(--ink);stroke-width:2;stroke-dasharray:4 3}
   .caption{color:var(--slate);font-size:12px;margin-top:8px;text-align:center}
   footer{color:var(--slate);font-size:12px;text-align:center;margin:30px 0}
@@ -122,12 +114,8 @@
 </head>
 <body>
 <header>
-  <div class="logo">J</div>
-  <div>
-    <div class="co">JURGENSEN</div>
-    <div class="prod">Bid Intelligence</div>
-  </div>
-  <span class="tag">ODOT historical bid benchmarking</span>
+  <h1>ODOT Bid Intelligence</h1>
+  <span class="tag">historical bid benchmarking</span>
   <span class="badge">prototype · GCM</span>
 </header>
 
@@ -443,8 +431,8 @@ function renderTrend(tr,unit){
   const x=i=>pad+ (tr.length<2?0.5:i/(tr.length-1))*(W-pad*2);
   const y=v=>H-pad-((v-lo)/span)*(H-pad*2-10);
   let pts=tr.map((d,i)=>`${x(i)},${y(d.median)}`).join(" ");
-  let g=`<polyline fill="none" stroke="#149947" stroke-width="2.5" points="${pts}"/>`;
-  tr.forEach((d,i)=>{g+=`<circle cx="${x(i)}" cy="${y(d.median)}" r="3.5" fill="#1f1f1f"><title>${d.year}: ${money(d.median)} (${d.n})</title></circle>
+  let g=`<polyline fill="none" stroke="#16395c" stroke-width="2.5" points="${pts}"/>`;
+  tr.forEach((d,i)=>{g+=`<circle cx="${x(i)}" cy="${y(d.median)}" r="3.5" fill="#f0a000"><title>${d.year}: ${money(d.median)} (${d.n})</title></circle>
      <text class="axis" x="${x(i)}" y="${H-8}" text-anchor="middle">${d.year}</text>`;});
   g+=`<text class="axis" x="4" y="${y(hi)+3}">${money(hi).replace('.00','')}</text>
       <text class="axis" x="4" y="${y(lo)+3}">${money(lo).replace('.00','')}</text>`;
