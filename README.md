@@ -1,12 +1,10 @@
-# jurgensen-bid-intel
+# ODOT Bid Intelligence
 
 A standalone tool that turns **public Ohio DOT (ODOT) bid data** into a searchable
 unit-price history, so estimators can see **where any number lands relative to what
 the market has actually bid** for the same pay item, quantity, district, and era.
 
-Built for The Jurgensen Company (heavy-highway / asphalt, ODOT District 8 region).
-
-**▶ Live app: https://zgiglio.github.io/jurgensen-bid-intel/**  (no install, just open it)
+**▶ Live app: https://whoisgcm.github.io/jurgensen-bid-intel/**  (no install, just open it)
 
 ---
 
@@ -122,4 +120,4 @@ retain the whole spread, not just the awarded price. See [`schema.sql`](schema.s
 ## Status
 
 **Phase 1 working** on real ODOT data (2022–2025). Standalone (not tied to HCSS
-HeavyBid). Live: https://zgiglio.github.io/jurgensen-bid-intel/
+HeavyBid). Live: https://whoisgcm.github.io/jurgensen-bid-intel/

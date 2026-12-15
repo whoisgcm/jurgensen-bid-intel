@@ -1,4 +1,4 @@
-"""SQLite connection and schema initialization for jurgensen-bid-intel."""
+"""SQLite connection and schema initialization for the ODOT bid price-history tool."""
 from __future__ import annotations
 
 import sqlite3

@@ -1,4 +1,4 @@
--- jurgensen-bid-intel : ODOT bid price-history schema (Phase 1)
+-- ODOT bid price-history schema (Phase 1)
 --
 -- Three tables model the ODOT bid universe:
 --   projects   one row per let contract
