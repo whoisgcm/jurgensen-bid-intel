@@ -4,7 +4,7 @@ A standalone tool that turns **public Ohio DOT (ODOT) bid data** into a searchab
 unit-price history, so estimators can see **where any number lands relative to what
 the market has actually bid** for the same pay item, quantity, district, and era.
 
-**▶ Live app: https://whoisgcm.github.io/jurgensen-bid-intel/**  (no install, just open it)
+**▶ Live app: https://whoisgcm.github.io/odot-bid-intel/**  (no install, just open it)
 
 ---
 
@@ -120,4 +120,4 @@ retain the whole spread, not just the awarded price. See [`schema.sql`](schema.s
 ## Status
 
 **Phase 1 working** on real ODOT data (2022–2025). Standalone (not tied to HCSS
-HeavyBid). Live: https://whoisgcm.github.io/jurgensen-bid-intel/
+HeavyBid). Live: https://whoisgcm.github.io/odot-bid-intel/
